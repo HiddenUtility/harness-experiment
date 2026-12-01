@@ -28,8 +28,10 @@ stream_max_retries = 10
 # HTTPリクエストの再試行回数
 request_max_retries = 5
 
-# localの Ollama を使用
+# project の .codex/config.tomlに書いても効果ない
+# ~/.codex/config.toml か config.<profile>.toml に書く必要がある．
 model_provider = "ollama_local"
+
 [model_providers.ollama_local]
 name = "Ollama localhost"
 base_url = "http://localhost:11434/v1/"
